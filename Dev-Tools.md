@@ -12,4 +12,6 @@ If I can not view your report card, you will not receive credit for this part of
 
 Here is [my report card](http://www.codeschool.com/users/csusbdt) for example.
 
-To complete this assignment, email me a link to your public Code School report card before the assignment deadline.
+Select another desktop browser, such as Firefox, Safari or Internet Explorer and learn how to use their Web developer tools.
+
+To complete this assignment, email me a link to your public Code School report card and a short description of the alternative browser you studied before the assignment deadline.
