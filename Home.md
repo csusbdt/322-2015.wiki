@@ -2,6 +2,8 @@
 
 __CSE 322 We Page Programming at CSUSB in Fall 2015__
 
+Add: Code School Javascript Roadtrip and Try jQuery.
+
 | Deadline |   ID   | Points |    Deliverable   | Notes |
 |----------|:------:|-------:|------------------|-------|
 | Sep 27   | c9     | 100    | [[Cloud9]]       |       | 
