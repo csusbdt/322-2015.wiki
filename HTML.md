@@ -1,8 +1,10 @@
 UNDER CONSTRUCTION
 
-## Reading
+## Instructions
 
 Read the beginner and intermediate sections of the [HTML tutorials at HTML Dog](http://htmldog.com/guides/html/).
+
+Create a website using Cloud9 that uses every element covered in the beginner and intermediate HTML Dog tutorials.
 
 <hr>
 
