@@ -8,3 +8,13 @@ function f() {
 }
 f();
 ```
+
+(2) Create a Web page that uses an HTML table.
+
+(3) Create a Web page that uses an image element.
+
+(4) Create a web page that lets the user play tic tac toe.
+
+(5) What are the differences between Javascript, CSS and HTML?
+
+(6) 
