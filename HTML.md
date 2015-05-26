@@ -2,7 +2,9 @@ UNDER CONSTRUCTION
 
 ## Reading
 
-Read the [HTML tutorials at HTML Dog](http://htmldog.com/guides/html/).
+Read the beginner and intermediate sections of the [HTML tutorials at HTML Dog](http://htmldog.com/guides/html/).
+
+<hr>
 
 Read and do the exercises for the Introduction, Browser, and HTML chapters of the [Front End Development Field Guide](http://fieldguide.andrewbrinker.com "Front End Development Field Guide").
 
