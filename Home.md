@@ -12,3 +12,4 @@ Add: Code School Javascript Roadtrip and Try jQuery.
 | Oct 7    | html2  | 100    | [[HTML/CSS Intermediate]]  | 10 days   |
 | Oct 23   | js1    | 100    | [[Javascript Course]]      | 15 days   |
 | Nov 1    | proto  | 100    | [[Javascript Prototypes]]  | 5 days    |
+| Nov 1    | exam   | 100    | [[Exam]]                   | 1 day     |
