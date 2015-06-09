@@ -109,9 +109,9 @@ Place the above code in a file named app.html. Load the file in your browser and
 
 Define an additional screen in app.html named gameplay.
 
-Add a "Play Game" button to the menu screen. When the user clicks the play game button, transition to the game play screen. Simulate a slow transition to the game play screen by displaying the loading screen for 2 seconds.
+Add a "Play Game" button to the menu screen. When the user clicks the play game button, transition to the game play screen.
 
-Include an "Exit" button in the gameplay screen. When the user clicks the exit button, transition directly to the menu screen without passing through the loading screen.
+Include an "Exit" button in the gameplay screen. When the user clicks the exit button, transition directly to the menu screen.
 
 ## Add a Hide Method
 
