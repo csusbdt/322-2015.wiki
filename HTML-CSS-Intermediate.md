@@ -1,3 +1,7 @@
+## QUESTION
+
+Do we need this assignment?  Maybe the Codecademy HTML/CSS course is enough.  Let me know what you think.
+
 ## Instructions
 
 Read the beginner and intermediate sections of the [HTML tutorials at HTML Dog](http://htmldog.com/guides/html/).
