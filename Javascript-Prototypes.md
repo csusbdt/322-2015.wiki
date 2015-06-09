@@ -37,7 +37,7 @@ Study the following code.
 </div>
 
 <div id="menu-screen">
-  <p>This is the menu screen. 
+  <p>This is the menu screen.
      Normally, there would be a menu of choices.
      But this is a stub, so you can only logout from here.
   </p>
@@ -46,14 +46,14 @@ Study the following code.
 
 <script>
 // Create one global object to hold all application data and logic.
-var app = { 
+var app = {
   screens: {},   // application screens
   Screen: null   // screen constructor
 };
 
 // Start the definition of the Screen constructor.
-app.Screen = function(name) {
-  this.name = name;
+app.Screen = function(id) {
+  this.id = id;
 };
 
 // Define a "static" variable to refer to the currently active screen.
@@ -61,7 +61,7 @@ app.Screen.currentScreen = null;
 
 // Define a function that Screen instances inherit.
 app.Screen.prototype.getDiv = function() {
-  return document.getElementById(this.name + '-screen');
+  return document.getElementById(this.id);
 };
 
 // Define another function that Screen instances inherit.
@@ -76,9 +76,9 @@ app.Screen.prototype.show = function() {
 // At this point, definition of the Screen constructor is done.
 
 // Create the screen instances.
-app.screens.loading = new app.Screen('loading');
-app.screens.login = new app.Screen('login');
-app.screens.menu = new app.Screen('menu');
+app.screens.loading = new app.Screen('loading-screen');
+app.screens.login = new app.Screen('login-screen');
+app.screens.menu = new app.Screen('menu-screen');
 
 // Initialize the currentScreen variable.
 app.Screen.currentScreen = app.screens.loading;
@@ -128,3 +128,7 @@ app.Screen.prototype.show = function() {
   app.Screen.currentScreen = this;
 };
 ~~~~
+
+## Publish Your Work
+
+Add app.html to your Cloud9 website and send me an email with a link to this file.
