@@ -1,6 +1,6 @@
 ## QUESTION
 
-Which of the two possibilities is better?  Let me know what you think.
+Which of the three possibilities is better?  Let me know what you think.
 
 ## Instructions
 
