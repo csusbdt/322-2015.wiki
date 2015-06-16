@@ -13,4 +13,5 @@ Add: Code School Javascript Roadtrip and Try jQuery.
 | Oct 23   | js1    | 100    | [[Javascript Course]]      | 15 days   |  40%   |
 | Nov 1    | proto  | 100    | [[Javascript Prototypes]]  | 5 days    |  99%   |
 | Nov 1    | game   | 100    | [[Game]]                   | 7 day     |  99%   |
+| Nov 1    | ajax   | 100    | [[Ajax]]                   | 3 days    |  20%   |
 
