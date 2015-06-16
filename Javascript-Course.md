@@ -1,6 +1,6 @@
 ## QUESTION
 
-Which of the three possibilities is better?  Let me know what you think.
+Which of the two possibilities is better?  Let me know what you think.
 
 ## Instructions
 
@@ -18,8 +18,3 @@ Use the knowledge you gained to add Javascript to your Cloud9 site in some way.
 
 To complete this assignment, email me a link to Web pages that you added Javascript to.
 
-## Possibility 3:
-
-Complete the [javascript.com course](https://www.javascript.com/).
-
-Notify me by email when you complete the course.
