@@ -16,5 +16,6 @@ Add: Code School Javascript Roadtrip and Try jQuery.
 | Nov 1    | ajax   | 100    | [[Ajax]]                   | 3 days    |  20%   |
 | Nov 2    | json   | 100    | [[Json]]                   | 2 days    |  20%   |
 | Nov 3    | clim   | 100    | [[Climate Data]]           | 3 days    |  20%   |
+| Nov 4    | ang    | 100    | [[Angular]]                | 10 days   |  20%   |
 
 
