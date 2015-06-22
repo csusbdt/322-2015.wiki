@@ -1,3 +1,3 @@
-Add [Reactjs](http://facebook.github.io/react/) to your website in some way.
+Create a new Node.js project in Cloud9 and use it to complete the [Reactjs tutorial](http://facebook.github.io/react/docs/tutorial.html).
 
-When you are done, send me an email with a link to the page (or pages) that you incorporated Reactjs into.
+When you are done, send me an email with a link to your running application.
