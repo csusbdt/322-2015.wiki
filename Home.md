@@ -16,5 +16,5 @@ __CSE 322 We Page Programming at CSUSB in Fall 2015__
 | Nov 1    | ajax   | 100    | [[Ajax]]                   | 3 days    |  20%   |
 | Nov 2    | json   | 100    | [[Json]]                   | 2 days    |  20%   |
 | Nov 3    | clim   | 100    | [[Climate Data]]           | 3 days    |  10%   |
-| Nov 4    | ang    | 100    | [[Angular]]                | 10 days   |  20%   |
+| Nov 4    | ang    | 100    | [[React]]                  | 10 days   |  20%   |
 
