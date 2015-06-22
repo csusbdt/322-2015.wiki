@@ -1,4 +1,4 @@
 ## Instructions
 
-Add features from Bootstrap to one or more pages in your website.
+Add features from [Bootstrap[(http://getbootstrap.com/) to one or more pages in your website.  Use Less to generate Bootstrap files for your site.
 
