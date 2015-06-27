@@ -13,7 +13,7 @@ __CSE 322 We Page Programming at CSUSB in Fall 2015__
 | Oct 23   | js1    | 100    | [[Javascript Course]]      | 15 days   |  40%   |
 | Nov 1    | proto  | 100    | [[Javascript Prototypes]]  | 5 days    |  99%   |
 | Nov 1    | game   | 100    | [[Game]]                   | 7 day     |  99%   |
-| Nov 1    | ajax   | 100    | [[Ajax]]                   | 3 days    |  20%   |
+| Nov 1    | ajax1  | 100    | [[Ajax]]                   | 3 days    |  20%   |
 | Nov 2    | json   | 100    | [[Json]]                   | 2 days    |  20%   |
 | Nov 3    | ajax2  | 100    | [[Ajax2]]                  | 3 days    |  30%   |
 | Nov 4    | react  | 100    | [[React]]                  | 10 days   |  40%   |
