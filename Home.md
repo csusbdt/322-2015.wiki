@@ -6,7 +6,7 @@ __CSE 322 We Page Programming at CSUSB in Fall 2015__
 |----------|:------:|-------:|----------------------------|-----------|--------|
 | Oct 7    | html1  | 100    | [[HTML/CSS Beginner]]      | 10 days   |  99%   |
 | Oct 11   | dev    | 100    | [[Dev Tools]]              | 2 days    |  99%   |
-| Sep 27   | c9     | 100    | [[Cloud9]]                 | 1 day     |  98%   |
+| Sep 27   | c9     | 100    | [[Cloud9]]                 | 1 day     |  99%   |
 | Oct 7    | html2  | 100    | [[HTML/CSS Intermediate]]  | 8 days    |  85%   |
 | Nov 4    | less   | 100    | [[Less]]                   | 4 days    |  65%   |
 | Nov 4    | bs     | 100    | [[Bootstrap]]              | 4 days    |  30%   |
