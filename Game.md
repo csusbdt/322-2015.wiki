@@ -10,7 +10,7 @@ Place your work in a folder named _game_ inside your repository.
 
 ## Instructions
 
-Build a Web application that lets the user play Tic Tac Toe against the computer. Your code should follow the pattern introduced in the prototype assignment.  The game should have the following screens.
+Build a Web application that lets the user play some simple game, such as Tic Tac Toe, against the computer. Your code should follow the pattern introduced in the prototype assignment.  The game should have the following screens.
 
 - Login screen
 - Menu Screen
@@ -36,7 +36,7 @@ The credits screen states who built the game and provides a button to return to 
 
 __Game Screen__
 
-The game screen let's the user play tic tac toe against the computer.  When the user transitions to the game screen, the application displays a 3 by 3 grid, which is initially blank. As each player takes a turn, an X or an O is added to the grid. After each turn, your code needs to check for a win or a tie. If either of these conditions are met, then the program displays the result and renders buttons to the user to either play again or return to the menu screen.
+The game screen let's the user play tic tac toe (or other simple game) against the computer.  In the case of tic tac toe, when the user transitions to the game screen, the application displays a 3 by 3 grid, which is initially blank. As each player takes a turn, an X or an O is added to the grid. After each turn, your code needs to check for a win or a tie. If either of these conditions are met, then the program displays the result and renders buttons to the user to either play again or return to the menu screen. In the case of a different game, you will need to think about how the game screen with function.
 
 __Statistics Screen__
 
