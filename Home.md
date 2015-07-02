@@ -2,7 +2,6 @@
 
 __CSE 322 Web Page Programming at CSUSB in Fall 2015__
 
-[Grade Sheet](https://docs.google.com/spreadsheets/d/1TEngjN127ti7bHQlKRtaUfX8pv43-EX6OX7vKHr8mWY/pubhtml?gid=1&single=true)
 
 | Deadline |   ID   | Points |         Deliverable        |   Notes   | Status |
 |----------|:------:|-------:|----------------------------|-----------|--------|
