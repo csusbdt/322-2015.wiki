@@ -66,10 +66,17 @@ Your score will be computed by dividing the total of all points earned by the to
 
 | Percent  | Grade |
 |----------|:-----:|
-| 90 - 100 |   A   |
-| 80 - 89  |   B   |
-| 79 - 80  |   C   |
-| 60 - 69  |   D   |
+| 95 - 100 |   A   |
+| 90 - 94  |   A-  |
+| 87 - 89  |   B+  |
+| 84 - 86  |   B   |
+| 80 - 83  |   B-  |
+| 77 - 79  |   C+  |
+| 74 - 76  |   C   |
+| 70 - 73  |   C-  |
+| 67 - 69  |   D+  |
+| 64 - 66  |   D   |
+| 60 - 63  |   D-  |
 |  0 - 59  |   F   |
 
 ## Students with disabilities
