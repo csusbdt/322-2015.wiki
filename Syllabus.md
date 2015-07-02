@@ -8,7 +8,7 @@
   <dt>Instructor</dt>      <dd>Dr. David Turner</dd>
   <dt>Email</dt>           <dd>dturner@csusb.edu</dd>
   <dt>Office hours</dt>    <dd>Mon/Wed 3:30 - 5:30, JB 340</dd>
-  <dt>Course schedule</dt> <dd><a href="https://github.com/csusbdt/322-2015/wiki">https://github.com/csusbdt/322-2015/wiki</a><dd>
+  <dt>Course website</dt>  <dd><a href="https://github.com/csusbdt/322-2015/wiki">https://github.com/csusbdt/322-2015/wiki</a><dd>
 </dl>
 
 ## Course Format
