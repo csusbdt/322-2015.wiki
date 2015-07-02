@@ -31,7 +31,6 @@ desktop computers and mobile devices.
 - Learn how to build Web pages for desktop browsers and mobile devices using HTML, CSS and Javascript.
 - Learn how to build native mobile applications using Web application techniques.
 - Learn how to use cloud computing services to develop and deploy Web applications.
-- Learn how to use the Git version control system.
 
 ##Labs/Assignments
 
