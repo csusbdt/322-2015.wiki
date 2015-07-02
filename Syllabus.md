@@ -9,8 +9,9 @@
   <dt>Email</dt>           <dd>dturner@csusb.edu</dd>
   <dt>Office hours</dt>    <dd>Mon/Wed 3:30 - 5:30, JB 340</dd>
   <dt>Course website</dt>  <dd><a href="https://github.com/csusbdt/322-2015/wiki">https://github.com/csusbdt/322-2015/wiki</a><dd>
-  <dt>[Grade Sheet](https://docs.google.com/spreadsheets/d/1TEngjN127ti7bHQlKRtaUfX8pv43-EX6OX7vKHr8mWY/pubhtml?gid=1&single=true) </dt>      <dd> </dd>
 </dl>
+
+[Grade Sheet](https://docs.google.com/spreadsheets/d/1TEngjN127ti7bHQlKRtaUfX8pv43-EX6OX7vKHr8mWY/pubhtml?gid=1&single=true)
 
 ## Course Format
 
