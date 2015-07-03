@@ -11,7 +11,7 @@ __CSE 322 Web Page Programming at CSUSB in Fall 2015__
 | Oct 7    | html2  | 100    | [[HTML/CSS Intermediate]]  | 8 days    |  85%   |
 | Nov 4    | less   | 100    | [[Less]]                   | 4 days    |  65%   |
 | Nov 4    | bs     | 100    | [[Bootstrap]]              | 4 days    |  30%   |
-| Oct 23   | js1    | 100    | [[Javascript Course]]      | 15 days (20&nbsp;hrs)   |  70%   |
+| Oct 23   | js1    | 100    | [[Javascript Course]]      | 15 days (20&nbsp;hrs)   |  99%   |
 | Nov 1    | proto  | 100    | [[Javascript Prototypes]]  | 5 days    |  99%   |
 | Nov 1    | game   | 100    | [[Game]]                   | 7 day     |  99%   |
 | Nov 1    | ajax1  | 100    | [[Ajax]]                   | 3 days    |  20%   |
