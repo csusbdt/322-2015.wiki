@@ -17,5 +17,5 @@ __CSE 322 Web Page Programming at CSUSB in Fall 2015__
 | Nov 1    | ajax1  | 100    | [[Ajax]]                   | 3 days    |  20%   |
 | Nov 2    | json   | 100    | [[Json]]                   | 2 days    |  20%   |
 | Nov 3    | ajax2  | 100    | [[Ajax2]]                  | 3 days    |  30%   |
-| Nov 4    | react  | 100    | [[React]]                  | 10 days   |  40%   |
+| Nov 4    | react  | 100    | [[React]]                  | 10 days   |  50%   |
 
