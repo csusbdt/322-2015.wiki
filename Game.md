@@ -1,6 +1,6 @@
 ## Overview
 
-This final assignment will take a lot of time to complete.  The purpose of the assignment is to practice with the design patterns you learned in the prototype assignment and with the HTML and CSS you learned in earlier assignments.  This assignment will also help you develop research skills needed to solve software development problems in general.
+The purpose of the assignment is to practice with the design patterns you learned in the prototype assignment and with the HTML and CSS you learned in earlier assignments.  This assignment will also help you develop research skills needed to solve software development problems in general.
 
 This assignment should take significantly more time than previous assignments.
 
