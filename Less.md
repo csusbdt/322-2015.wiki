@@ -1,6 +1,6 @@
-Use [Less](http://lesscss.org/) to generate the CSS in your site.  
+Use [Less](http://lesscss.org/) to generate the CSS for one page in your site.  
 
-Use Less in client-side mode.  In other words, have javascript running in the browser to transform your Less scripts into css.
+Use Less in client-side mode.  In other words, have javascript running in the browser to transform your Less script into css.
 
 Use the following features of Less:
 
