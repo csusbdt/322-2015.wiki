@@ -10,4 +10,6 @@ Use the following features of Less:
 * parent selector
 * functions
 
+If you are having trouble with this assignment, you can optionally watch [this video walk-through](http://youtu.be/Ifl00rcafWQ) of the assignment.
+
 Send me an email with a link to the page (or pages) in your site that use Less.
