@@ -6,8 +6,8 @@ Use the following features of Less:
 
 * variables
 * mixins
-* parent selector
 * nested rules
+* parent selector
 * functions
 
 Send me an email with a link to the page (or pages) in your site that use Less.
