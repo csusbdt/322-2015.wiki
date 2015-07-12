@@ -10,8 +10,8 @@ __CSE 322 Web Page Programming at CSUSB in Fall 2015__
 | Sep 27   | c9     | 100    | [[Cloud9]]                 | 1 day (1&nbsp;hr)      |  99%   |
 | Oct 7    | html   | 100    | [[HTML Intermediate]]      | ? days (?&nbsp;hrs)   |  65%   |
 | Oct 7    | css    | 100    | [[CSS Intermediate]]       | ? days (?&nbsp;hrs)   |  65%   |
-| Nov 4    | less   | 100    | [[Less]]                   | 4 days    |  65%   |
-| Nov 4    | bs     | 100    | [[Bootstrap]]              | 4 days    |  30%   |
+| Nov 4    | less   | 100    | [[Less]]                   | 4 days    |  99%   |
+| Nov 4    | bs     | 100    | [[Bootstrap]]              | 4 days    |  40%   |
 | Oct 23   | js1    | 100    | [[Javascript Course]]      | 15 days (20&nbsp;hrs)   |  99%   |
 | Nov 1    | proto  | 100    | [[Javascript Prototypes]]  | 5 days    |  99%   |
 | Nov 1    | game   | 100    | [[Game]]                   | 7 day     |  99%   |
