@@ -6,7 +6,9 @@ The purpose of this assignment is to learn about Javascript's prototypal inherit
 
 Read [Prototypal inheritance](http://javascript.info/tutorial/inheritance) and [Understanding JavaScript Prototypes](http://javascriptweblog.wordpress.com/2010/06/07/understanding-javascript-prototypes/).
 
-## Example
+## Instructions
+
+Place your work for this assignment in a folder named _prototype_ in your Cloud9 workspace.
 
 Study the following code.
 
