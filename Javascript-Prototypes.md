@@ -105,11 +105,11 @@ app.screens.login.show();
 </html>
 ~~~~
 
-Place the above code in a file named app.html. Load the file in your browser and observe its behavior.
+Place the above code in a file named index.html in the assignment folder (_prototype_). Load the file in your browser and observe its behavior.
 
 ## Add a Game Play Screen
 
-Define an additional screen in app.html named gameplay.
+Define an additional screen in index.html named _gameplay_.
 
 Add a "Play Game" button to the menu screen. When the user clicks the play game button, transition to the game play screen.
 
@@ -133,4 +133,5 @@ app.Screen.prototype.show = function() {
 
 ## Publish Your Work
 
-Add this file to your Cloud9 website and send me an email with a link to it.
+When you have completed work on this assignment, send me a link to the file you developed according to the instructions.
+
