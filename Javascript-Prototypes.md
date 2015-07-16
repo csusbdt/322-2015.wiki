@@ -115,7 +115,7 @@ Include an "Exit" button in the gameplay screen. When the user clicks the exit b
 
 ## Add a Hide Method
 
-The example Screen constructor has two methods that instances inherit: getDiv and show. Add a third method named _hide_ that when called sets the display attribute of the screen div to none.
+The example Screen constructor has two methods that instances inherit: _getDiv_ and _show_. Add a third method named _hide_ that when called sets the display attribute of the screen's div to _none_.  In addition to running correctly, make sure that your code makes sense from a readability point of view.
 
 Use the above method to simplify the show method as follows.
 
