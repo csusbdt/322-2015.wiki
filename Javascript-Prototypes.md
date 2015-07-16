@@ -131,4 +131,4 @@ app.Screen.prototype.show = function() {
 
 ## Publish Your Work
 
-Add app.html to your Cloud9 website and send me an email with a link to this file.
+Add this file to your Cloud9 website and send me an email with a link to it.
