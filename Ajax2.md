@@ -4,7 +4,7 @@
 2. Use the [GitHub Markdown API](https://developer.github.com/v3/markdown/) to perform the following functionality for users.  The user types in markdown into a textarea element.  When the user clicks the transform button, Javascript submits the text to the raw mode GitHub markdown API and renders the result.  Make requests to the following url: https://api.github.com/markdown/raw. 
 3. Send me an email before the assignment deadline with a link to your workspace.  Write _ajax2 assignment_ in the subject line of the email.
 
-Hint: Suppose _result_ is the id of a div in your page. Insert the HTML returned from Github using the following.
+I've left out a lot of details to give you practice with research.  However, here is one hint that might help you solve the problem:  Suppose _result_ is the id of a div in your page. In this case, you can insert the HTML returned from Github into your Web page using the following.
 
 <pre>
 document.getElementById('result').innerHTML = the-result-string
