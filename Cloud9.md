@@ -1,11 +1,11 @@
 ## Introduction
 
-In this course, you will create a single Cloud9 workspace named _322_ and use it for all your assignments.  The purpose of this assignment is to get started with this process by creating an HTML5 Cloud9 workspace and sharing it with me.
+In this course, you will create a single Cloud9 workspace named _cse322_ and use it for all your assignments.  The purpose of this assignment is to get started with this process by creating an HTML5 Cloud9 workspace and sharing it with me.
 
 ## Instructions
 
 1. Create a free [Cloud9](http://c9.io/) account.
-2. Create a Cloud9 workspace named __322__ using the HTML5 project type.  You will do all your work in this workspace for the remainder of the course.
+2. Create a Cloud9 workspace named __cse322__ using the HTML5 project type.  You will do all your work in this workspace for the remainder of the course.
 3. Create a file named _index.html_ to serve as the home page for your site.  Include the following list in this file.
 <pre>
 &lt;h2>CSE 322 Assignments&lt;/h2>
