@@ -1,6 +1,6 @@
 ## Instructions
 
-1. In your _322_ workspace, create a folder named _bootstrap_.  Place all the work you do for this assignment in this folder.
+1. In your _cse322_ workspace, create a folder named _bootstrap_.  Place all the work you do for this assignment in this folder.
 2. Read about [Bootstrap](http://getbootstrap.com/).  Use one of the supplied templates to create and example website in the _bootstrap_ folder of your workspace.
 4. Send me an email before the assignment deadline with a link to your workspace.  Write _bootstrap assignment_ in the subject line of the email.
 
