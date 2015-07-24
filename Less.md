@@ -1,16 +1,12 @@
-Use [Less](http://lesscss.org/) in client-side mode to generate the CSS for one or more pages in your Cloud9 website.
+## Instructions
 
-Use the following features of Less:
-
+1. In your _322_ workspace, create a folder named _less_.  Place all the work you do for this assignment in this folder.
+2. Use [Less](http://lesscss.org/) in client-side mode to generate the CSS for one or more pages in the less folder of you Cloud9 workspace.  Make sure you read through the [Features page](http://lesscss.org/features/). Use the following features of Less:
 * variables
 * mixins
 * nested rules
 * parent selector
 * functions
+4. Send me an email before the assignment deadline with a link to your workspace.  Write _less assignment_ in the subject line of the email.
 
-Place your work in a folder named _less_ inside your Cloud9 workspace.
-
-If you are having trouble with this assignment, you can optionally watch [this video walk-through](http://youtu.be/Ifl00rcafWQ) of the assignment.  And make sure you read through the 
-[Features page](http://lesscss.org/features/).
-
-Send me an email with a link to the page (or pages) in your site that use Less.
+If you are having trouble with this assignment, you can optionally watch [this video walk-through](http://youtu.be/Ifl00rcafWQ) of the assignment.  
