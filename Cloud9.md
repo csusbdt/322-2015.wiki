@@ -5,5 +5,5 @@
 3. Create a file named _index.html_ and populate it with code copied from _hello-world.html_.
 4. Modify _index.html_ in some way that does not break the web page.
 5. Share your workspace with me, so that I can evaluate your work through out the course.  My Cloud9 id is _csusbdt_.
-6. Send me an email with a link to your workspace.  In the subject line of the email, use "cloud9 assignment".
+6. Send me an email with a link to your workspace.  Write _cloud9 assignment_ in the subject line of the email,.
 
