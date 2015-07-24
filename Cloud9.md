@@ -10,7 +10,14 @@ In this course, you will create a single Cloud9 workspace named _322_ and use it
 <pre>
 &lt;h2>CSE 322 Assignments&lt;/h2>
 &lt;ul>
-&nbsp;&nbsp; &lt;li>&lt;a href="html/">html&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="html/">html&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="css/">css&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="less/">less&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="bootstrap/">bootstrap&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="ajax/">ajax&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="json/">json&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="ajax2/">ajax2&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="react/">react&lt;/a>
 &lt;/ul>
 </pre>
 4. Share your workspace with me, so that I can evaluate your work through out the course.  My Cloud9 id is _csusbdt_.
