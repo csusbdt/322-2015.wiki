@@ -7,6 +7,7 @@
   * nested rules
   * parent selector
   * functions
+
 Make sure you read through the [Features page](http://lesscss.org/features/).
 4. Send me an email before the assignment deadline with a link to your workspace.  Write _less assignment_ in the subject line of the email.
 
