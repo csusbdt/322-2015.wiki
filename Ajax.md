@@ -4,7 +4,8 @@
 2. Read steps 1 and 2 of the [Mozilla tutorial on Ajax](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started).
 3. Do step 3 of the [Mozilla tutorial on Ajax](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started).  Place your code in files named _step3.html_ and _test.html_.
 4. Do step 4 of the [Mozilla tutorial on Ajax](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started).  Place your code in files named _step4.html_ and _test.xml_.
-5. Do step 5 of the [Mozilla tutorial on Ajax](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started).  Place your code in files named _step5.html_ and _test.php_. You can use the following code for the contents of test.php.
+5. Read about [the JSON data representation format](http://json.org/).
+6. Do step 5 of the [Mozilla tutorial on Ajax](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started).  Place your code in files named _step5.html_ and _test.php_. You can use the following code for the contents of test.php.
 <pre>
 &lt;?php 
     $array = [
