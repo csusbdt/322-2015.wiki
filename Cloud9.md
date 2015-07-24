@@ -8,10 +8,10 @@ In this course, you will create a single Cloud9 workspace named _322_ and use it
 2. Create a Cloud9 workspace named __322__ using the HTML5 project type.  You will do all your work in this workspace for the remainder of the course.
 3. Create a file named _index.html_ to serve as the home page for your site.  Include the following list in this file.
 <pre>
-<h2>CSE 322 Assignments</h2>
-<ul>
-  <li><a href="html/">html</a>
-</ul>
+&lt;h2>CSE 322 Assignments&lt;/h2>
+&lt;ul>
+  &lt;li>&lt;a href="html/">html&lt;/a>
+&lt;/ul>
 </pre>
 4. Share your workspace with me, so that I can evaluate your work through out the course.  My Cloud9 id is _csusbdt_.
 5. Send me an email with a link to your workspace.  Write _cloud9 assignment_ in the subject line of the email.
