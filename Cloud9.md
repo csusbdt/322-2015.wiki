@@ -20,6 +20,7 @@ In this course, you will create a single Cloud9 workspace named _322_ and use it
 &nbsp;&nbsp;&lt;li>&lt;a href="react/">react&lt;/a>
 &lt;/ul>
 </pre>
+These links point to folders that contain work from subsequent assignments.
 4. Share your workspace with me, so that I can evaluate your work through out the course.  My Cloud9 id is _csusbdt_.
 5. Send me an email with a link to your workspace.  Write _cloud9 assignment_ in the subject line of the email.
 
