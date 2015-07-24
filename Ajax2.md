@@ -1,3 +1,5 @@
-Use the [GitHub Markdown API](https://developer.github.com/v3/markdown/) in your website in some way.
+## Instructions
 
-Send me an email with a link to a page that illustrates the use of the GitHub markdown API.
+1. In your _cse322_ workspace, create a folder named _ajax2_.  Place all the work you do for this assignment in this folder.
+2. Use the [GitHub Markdown API](https://developer.github.com/v3/markdown/) to perform the following functionality for users.  The user types in markdown into a textarea element.  When the user clicks the transform button, Javascript submits the text to the GitHub markdown API and renders the result.
+3. Send me an email before the assignment deadline with a link to your workspace.  Write _ajax2 assignment_ in the subject line of the email.
