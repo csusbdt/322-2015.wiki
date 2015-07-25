@@ -15,7 +15,6 @@ In this course, you will create a single Cloud9 workspace named _cse322_ and use
 &nbsp;&nbsp;&lt;li>&lt;a href="less/">less&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="bootstrap/">bootstrap&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="ajax/">ajax&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="json/">json&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="ajax2/">ajax2&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="react/">react&lt;/a>
 &lt;/ul>
