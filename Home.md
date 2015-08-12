@@ -13,7 +13,7 @@ __CSE 322 Web Page Programming at CSUSB in Fall 2015__
 | Nov 4    | less   | 100    | [[Less]]                   | 4 days    |  99%   |
 | Nov 4    | bs     | 100    | [[Bootstrap]]              | 4 days    |  99%   |
 | Oct 23   | js     | 100    | [[Javascript Course]]      | 15 days (20&nbsp;hrs)   |  99%   |
-| Nov 1    | ajax1  | 100    | [[Ajax]]                   | 3 days    |  80%   |
-| Nov 3    | ajax2  | 100    | [[Ajax2]]                  | 3 days    |  80%   |
-| Nov 4    | react  | 100    | [[React]]                  | 2 days    |  50%   |
+| Nov 1    | ajax1  | 100    | [[Ajax]]                   | 3 days    |  90%   |
+| Nov 3    | ajax2  | 100    | [[Ajax2]]                  | 3 days    |  90%   |
+| Nov 4    | react  | 100    | [[Site]]                   | ? days    |  90%   |
 
