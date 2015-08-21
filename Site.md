@@ -1,3 +1,7 @@
-Build a public website through some web hosting service. The site should have multiple pages and use the CSS media query mechanism to make the site work differently on phones versus laptop/desktop computers.
+Build a public website through some web hosting service. The site should have multiple pages and use the CSS media query mechanism to make the site work differently on phones versus laptop/desktop computers.  The site should be complete; there should be no unfinished areas under construction.
 
 It is possible to get free web hosting service.  For example, GitHub provides a free means to publish Web pages through a service called _GitHub Pages_.
+
+Student sites:
+
+* [Carlos Gomez: Nirvana Fan Made Website](http://gomezcb.github.io/)
