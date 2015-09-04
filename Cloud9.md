@@ -20,6 +20,6 @@ In this course, you will create a single Cloud9 workspace named _cse322_ and use
 &lt;/ul>
 </pre>
 These links point to folders that contain work from subsequent assignments.
-4. Share your workspace with me, so that I can evaluate your work through out the course.  My Cloud9 id is _csusbdt_.
+4. Share your workspace with me, so that I can evaluate your work through out the course.  My Cloud9 id is _csusbdt_. Make sure you give me read-write privileges.
 5. Send me an email with a link to your workspace.  Write _cloud9 assignment_ in the subject line of the email.
 
