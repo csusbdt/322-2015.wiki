@@ -15,5 +15,5 @@ __CSE 322 Web Page Programming at CSUSB in Fall 2015__
 | Nov 7    | js     | 100    | [[Javascript Course]]      |           |
 | Nov 14   | ajax1  | 100    | [[Ajax]]                   |           |
 | Nov 26   | ajax2  | 200    | [[Ajax2]]                  |           |
-| Dec 9    | react  | 100    | [[Site]]                   |           |
+| Dec 9    | site   | 100    | [[Site]]                   |           |
 
