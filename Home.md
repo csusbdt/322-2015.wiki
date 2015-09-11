@@ -6,7 +6,7 @@ __CSE 322 Web Page Programming at CSUSB in Fall 2015__
 | Deadline |   ID   | Points |         Deliverable        |   Notes   | Status |
 |----------|:------:|-------:|----------------------------|-----------|--------|
 | Oct 7    | begin  | 100    | [[HTML/CSS Beginner]]      | 10 days (9&nbsp;hrs)   |  99%   |
-| Oct 11   | dev    | 100    | [[Dev Tools]]              | 2 days (2-6&nbsp;hrs)    |  99%   |
+| Oct 11   | dev    |  20    | [[Dev Tools]]              | 2 days (2-6&nbsp;hrs)    |  99%   |
 | Sep 27   | c9     | 100    | [[Cloud9]]                 | 1 day (1&nbsp;hr)      |  99%   |
 | Oct 7    | html   | 100    | [[HTML Intermediate]]      | 5 days (?&nbsp;hrs)   |  90%   |
 | Oct 7    | css    | 100    | [[CSS Intermediate]]       | 5 days (?&nbsp;hrs)   |  90%   |
@@ -14,6 +14,6 @@ __CSE 322 Web Page Programming at CSUSB in Fall 2015__
 | Nov 4    | bs     | 100    | [[Bootstrap]]              | 4 days    |  99%   |
 | Oct 23   | js     | 100    | [[Javascript Course]]      | 15 days (20&nbsp;hrs)   |  99%   |
 | Nov 1    | ajax1  | 100    | [[Ajax]]                   | 3 days    |  90%   |
-| Nov 3    | ajax2  | 100    | [[Ajax2]]                  | 3 days    |  90%   |
+| Nov 3    | ajax2  | 200    | [[Ajax2]]                  | 3 days    |  90%   |
 | Nov 4    | react  | 100    | [[Site]]                   | ? days    |  90%   |
 
