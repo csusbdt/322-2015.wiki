@@ -9,3 +9,4 @@ Student sites:
 * [Steven Tang: the TV show "How I Met Your Mother!"](http://csusbst.github.io/)
 * [Mark Martinez: Site that uses the League of Legends API](http://www.myfantasylcspoints.xyz/)
 * [Tan Do: Quadcopters](http://quadcopter101.neocities.org/)
+* [Mohammed Almarshud: Ford cars](https://qeeft.github.io/sample-ford-site/index.html)
