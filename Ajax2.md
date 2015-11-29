@@ -8,7 +8,7 @@ Do not display the result in a popup window.
 
 Do not display HTML code; insert the returned HTML into the document so that it is rendered to the user in the normal way.
 
-Solve this problem by using the XMLHttpRequest object that you learned about in the previous assignment.  Do not use Ajax facilities of a library such as jQuery.
+Solve this problem by using the XMLHttpRequest object that you learned about in the previous assignment.  Do not use Ajax facilities of a library such as jQuery. Do not use jQuery or other library to insert the result into the document.
 
 I've left out a lot of details to give you practice with research.  However, here is one hint that might help you solve the problem:  Suppose _result_ is the id of a div in your page. In this case, you can insert the HTML returned from Github into your Web page using the following.
 
