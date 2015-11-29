@@ -23,3 +23,17 @@ These links point to folders that contain work from subsequent assignments.
 4. Share your workspace with me, so that I can evaluate your work through out the course.  My Cloud9 id is _csusbdt_. Make sure you give me read-write privileges.
 5. Send me an email with a link to your workspace.  Write _cloud9 assignment_ in the subject line of the email.
 
+## Issue
+
+Toward the end of the Fall 2015 quarter, students were starting to get the following error message when trying to run their projects.
+
+    sed: can't read /etc/php5/apache2/conf.d/20-xdebug.ini: No such file or directory
+    Process exited with code: 2
+
+I don't know how to fix this but I do know a work-around.  Open a terminal window and run the following command:
+
+    apache2 -k start
+
+The command runs correctly without reporting anything.
+
+You'll need to know the url of your running application, so you should first run using the run button and then open the url that appears above the error message.  After this, then run the apache2 command given above to start the server.
