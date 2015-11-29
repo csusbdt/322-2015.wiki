@@ -1,8 +1,9 @@
 ## Instructions
 
 1. In your _cse322_ workspace, create a folder named _ajax2_.  Place all the work you do for this assignment in this folder.
-2. Use the [GitHub Markdown API](https://developer.github.com/v3/markdown/) to perform the following functionality for users.  The user types in markdown into a textarea element.  When the user clicks the transform button, Javascript submits the text to the raw mode GitHub markdown API and renders the result in the Web page.  Do not display the result in a popup window. Do not display HTML code; the returned HTML should be inserted into the document and rendered to the user.  Make requests to the following url: https://api.github.com/markdown/raw. 
-3. Send me an email before the assignment deadline with a link to your workspace.  Write _ajax2 assignment_ in the subject line of the email.
+2. Use the [GitHub Markdown API](https://developer.github.com/v3/markdown/) to perform the following functionality for users.  The user types in markdown into a textarea element.  When the user clicks the transform button, Javascript submits the text to the raw mode GitHub markdown API and renders the result in the Web page.  Do not display the result in a popup window. Do not display HTML code; the returned HTML should be inserted into the document and rendered to the user.  Make requests to the following url: https://api.github.com/markdown/raw. 3. Send me an email before the assignment deadline with a link to your workspace.  Write _ajax2 assignment_ in the subject line of the email.
+
+Solve this problem by using the XMLHttpRequest object that you learned about in the previous assignment.  Do not use Ajax facilities of a library such as jQuery.
 
 I've left out a lot of details to give you practice with research.  However, here is one hint that might help you solve the problem:  Suppose _result_ is the id of a div in your page. In this case, you can insert the HTML returned from Github into your Web page using the following.
 
