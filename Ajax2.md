@@ -9,3 +9,7 @@ I've left out a lot of details to give you practice with research.  However, her
 <pre>
 document.getElementById('result').innerHTML = the-result-string
 </pre>
+
+## Recommendation
+
+Based on his experience with this assignment, Kristian Howard recommends the [W3Schools tutorial on AJAX](http://www.w3schools.com/ajax/default.asp).
