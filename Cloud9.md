@@ -36,4 +36,4 @@ I don't know how to fix this but I do know a work-around.  Open a terminal windo
 
 The command runs correctly without reporting anything.
 
-You'll need to know the url of your running application, so you should first run using the run button and then open the url that appears above the error message.  After this, then run the apache2 command given above to start the server.
+You'll need to know the url of your running application, so you should first start Apache using the run button and open the url that appears above the error message.  After this, run the apache2 command given above to start the server.
