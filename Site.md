@@ -8,9 +8,11 @@ Student sites:
 
 * [Tan Do: Quadcopters](http://quadcopter101.neocities.org/)
 * [Mohammed Almarshud: Ford cars](https://qeeft.github.io/sample-ford-site/index.html)
-* [Fahad Alsadda: Saudi Arabia](http://saddafm.github.io/index.html)
 * [Carlos Gomez: Nirvana Fan Made Website](http://gomezcb.github.io/)
 * [Mark Martinez: Site that uses the League of Legends API](http://www.myfantasylcspoints.xyz/)
 * [Steven Tang: the TV show "How I Met Your Mother!"](http://csusbst.github.io/)
 * [Ivonne Ramirez: Butterflies](http://ivonne4035.github.io/index.html)
+<!--
+* [Fahad Alsadda: Saudi Arabia](http://saddafm.github.io/index.html)
 * [Mohammed Alassaf: Real Madrid Soccer Club](http://mohammedassaf.github.io/index.html)
+-->
