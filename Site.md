@@ -16,3 +16,4 @@ Student sites:
 * [David Perez: World of Football](http://004505383.github.io/index.html)
 * [Fahad Alsadda: Saudi Arabia](http://saddafm.github.io/index.html)
 * [Mohammed Almarshud: Ford cars](https://qeeft.github.io/sample-ford-site/index.html)
+* [Miguel Saldivar: Fan site for the Strokes](http://miguelsaldivar.github.io/)
