@@ -6,6 +6,7 @@ It is possible to get free web hosting service.  For example, GitHub provides a 
 
 Student sites:
 
+* [Kristian Howard: Portfolio site](http://kristianhoward.github.io/)
 * [Gilbert Dyke: Linux](http://gibbdyck.github.io/) SHOWS HOW TO CITE SOURCES
 * [Tan Do: Quadcopters](http://quadcopter101.neocities.org/)
 * [Carlos Gomez: Nirvana Fan Made Website](http://gomezcb.github.io/)
