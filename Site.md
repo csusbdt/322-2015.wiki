@@ -17,3 +17,4 @@ Student sites:
 * [Fahad Alsadda: Saudi Arabia](http://saddafm.github.io/index.html)
 * [Mohammed Almarshud: Ford cars](https://qeeft.github.io/sample-ford-site/index.html)
 * [Miguel Saldivar: Fan site for the Strokes](http://miguelsaldivar.github.io/)
+* [Adam Salcido: Max Meter and Fighting games](http://asalcido07.github.io/index.html)
