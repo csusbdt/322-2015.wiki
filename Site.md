@@ -26,3 +26,4 @@ Student sites:
 * [Melanie Slater: sport fishing business site](http://gamefishersportfishing.neocities.org/index.html)
 * [Seth Lemanek: Company of Heroes fan site](http://bioshock667.github.io/index.html)
 * [Ahmed Abdellatif: Egypt](http://ahmed0315.github.io/visit-egypt/index.html)
+* [Mohammed Alotaibi: Apple](http://mohammedmg.github.io/index.html)
