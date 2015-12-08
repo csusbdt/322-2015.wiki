@@ -24,3 +24,4 @@ Student sites:
 * [Robert Mettetal: The Cassini-Huygens Spacecraft](http://rmmcse322.tk/part1.html)
 * [Michael Duarte: resume site](http://mduarte14.github.io/WP-Site/)
 * [Melanie Slater: sport fishing business site](http://gamefishersportfishing.neocities.org/index.html)
+* [Seth Lemanek: Company of Heroes fan site](http://bioshock667.github.io/index.html)
