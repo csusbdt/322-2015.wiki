@@ -22,3 +22,4 @@ Student sites:
 * [Thomas Clyde: Self Portrait](http://thomasclyde.github.io/index.html)
 * [Zijun Zhao: The Big Bang TV Show](http://gre986.github.io/)
 * [Robert Mettetal: The Cassini-Huygens Spacecraft](http://rmmcse322.tk/part1.html)
+* [Michael Duarte: resume site](http://mduarte14.github.io/WP-Site/)
