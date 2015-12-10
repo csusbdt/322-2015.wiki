@@ -27,3 +27,4 @@ Student sites:
 * [Seth Lemanek: Company of Heroes fan site](http://bioshock667.github.io/index.html)
 * [Ahmed Abdellatif: Egypt](http://ahmed0315.github.io/visit-egypt/index.html)
 * [Mohammed Alotaibi: Apple](http://mohammedmg.github.io/index.html)
+* [Eric Tomasso: GitHUB API Stuff](http://etroimcasso.ddns.net/cse322/bootstrap/index.html)
